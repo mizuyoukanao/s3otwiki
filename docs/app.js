@@ -13,11 +13,9 @@ const tools = [
 ];
 const pages = [...chapters, ...tools];
 const num = i => String(i+1).padStart(2,'0');
-const picture = page => `<svg class="spot" aria-hidden="true" viewBox="0 0 140 120"><use href="assets/steps.svg#${page.id}"/></svg>`;
 $('#cards').innerHTML = chapters.map((page,i)=>`
 <a class="card" href="#${page.id}">
   <span class="number">STEP ${num(i)}</span>
-  ${picture(page)}
   <h3>${page.title}</h3><p>${page.summary}</p>
   <span class="forward">${icon('arrow')}</span>
 </a>`).join('');
@@ -83,7 +81,7 @@ function render(){
   const id = location.hash.slice(1);
   const page = pages.find(entry=>entry.id===id);
   const index = chapters.indexOf(page);
-  $('#home').hidden = !!page;
+  $('#overview').hidden = !!page;
   $('#detail').hidden = !page;
   for(const link of document.querySelectorAll('nav a')){
     if(link.hash===(!page||index>=0?'#steps':'#'+id)) link.setAttribute('aria-current','page');
@@ -113,10 +111,11 @@ const query = $('dialog input');
 const normalize = text => text.normalize('NFKC').toLowerCase().trim();
 function search(){
   const terms = normalize(query.value).split(/\s+/);
+  const relevance = page => terms.filter(term=>normalize(page.title+' '+page.summary).includes(term)).length;
   const results = pages.filter(page=>{
     const text = normalize([page.title,page.summary,page.lead,page.body,...(page.tasks||[])].join(' ').replace(/<[^>]+>/g,''));
     return terms.every(term=>text.includes(term));
-  });
+  }).sort((a,b)=>relevance(b)-relevance(a));
   $('#results').innerHTML = results.map(page=>`<a href="#${page.id}">${page.title}${icon('arrow')}</a>`).join('') || '<p>該当する記事がありません。別の言葉でお試しください。</p>';
 }
 $('#open-search').onclick = () => {

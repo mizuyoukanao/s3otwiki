@@ -1,6 +1,6 @@
 # S3OT Wiki
 
-[スプラトゥーン3のオフライン大会を開くには？](https://mizuyoukanao.github.io/s3otwiki/)
+[スプラトゥーン3のオフライン大会開くには？](https://mizuyoukanao.github.io/s3otwiki/)
 
 日本国内で個人が開く4対4の大会を想定した非公式ガイド。大会の企画から当日の運営までを6ステップに分け、機材計算、チェックリスト、FAQを用意しています。
 
