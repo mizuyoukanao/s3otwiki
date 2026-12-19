@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>スプラトゥーン3のオフライン大会を開くには？｜S3OT Wiki</title>
+<meta name="description" content="スプラトゥーン3のオフライン大会を初めて主催する人へ。企画から会場選び、LANプレイの設定、当日の進行までを6ステップで解説。機材計算と準備チェックリスト付き。">
+<meta name="theme-color" content="#faf9f5">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/type.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="guide.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M8 5H5Q3 5 3 7v13q0 2 2 2h14q2 0 2-2V7q0-2-2-2h-3M8 3h8v4H8zm0 11 3 3 5-6"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+</svg>
+<header>
+<div class="wrap bar">
+<a class="brand" href="#home" aria-label="S3OT Wiki ホーム"><img src="assets/mark.svg" width="48" height="48" alt=""><span>S3OT <em>Wiki</em></span></a>
+<nav id="nav" aria-label="メイン">
+<a href="#steps" aria-current="page">開催ガイド</a>
+<a href="#equipment">機材計算</a>
+<a href="#checklist">チェックリスト</a>
+<a href="#faq">よくある質問</a>
+</nav>
+<button id="open-search" aria-label="サイト内検索"><svg><use href="#search"/></svg><span>サイト内検索</span><kbd>/</kbd></button>
+<button id="open-menu" aria-expanded="false" aria-controls="nav" aria-label="メニュー"><svg><use href="#menu"/></svg></button>
+</div>
+</header>
+<main>
+<div id="home">
+<section class="hero">
+<div class="wrap intro">
+<div class="copy">
+<div class="tag"><i></i>大会主催者向けガイド</div>
+<h1><span>スプラトゥーン3の</span><br><strong>オフライン大会</strong><br>を開くには<span class="purple">？</span></h1>
+<p>企画から会場選び、機材の準備、当日の運営まで。<br>初めての大会主催に必要なことを、6ステップで解説。</p>
+<div class="actions"><a class="btn primary" href="#plan">ガイドを読む<svg><use href="#arrow"/></svg></a>
+<a class="btn" href="#checklist"><svg><use href="#list"/></svg>チェックリスト</a></div>
+</div>
+<img class="art" src="assets/gamepad.svg" width="700" height="500" alt="" fetchpriority="high">
+</div>
+</section>
+<section class="wrap steps" id="steps">
+<div class="heading"><h2>開催までの6ステップ</h2><span>STEP GUIDE</span></div>
+<div class="grid" id="cards"></div>
+</section>
+<noscript>各ステップと準備ツールを表示するにはJavaScriptを有効にしてください。<a href="https://www.nintendo.co.jp/tournament_guideline/index.html">任天堂の大会ガイドライン</a></noscript>
+</div>
+<div id="detail" class="wrap" hidden></div>
+</main>
+<footer><div class="wrap">
+<div><b>S3OT Wiki</b><p>個人が運営する非公式ガイドです。任天堂の協賛・提携を受けていません。</p></div>
+<a href="https://www.nintendo.co.jp/tournament_guideline/index.html">任天堂の大会ガイドライン ↗</a>
+<a href="https://github.com/mizuyoukanao/s3otwiki">GitHub ↗</a>
+</div></footer>
+<dialog aria-label="サイト内検索">
+<div class="field"><svg><use href="#search"/></svg><input type="search" placeholder="キーワードを入力" aria-label="キーワード" autocomplete="off"><button aria-label="閉じる"><svg><use href="#close"/></svg></button></div>
+<div id="results"></div>
+</dialog>
+</body>
+</html>
